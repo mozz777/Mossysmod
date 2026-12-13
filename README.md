@@ -12,11 +12,3 @@ HOW TO INSTALL (manual)
 
 4. Launch BONELAB and enjoy
 
-
-HOW TO INSTALL (AUTO)
-
-go to https://mod.io/g/bonelab/m/mossys-mod and subscribe to the mod 
-
-in BONELAB ensure you are linked to your mod.io account
-
-and click download all to install all mods
